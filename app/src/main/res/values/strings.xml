@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">IPTV Player</string>
+    <string name="my_lists">Minhas listas</string>
+    <string name="empty_lists">Nenhuma lista ainda.\nAdicione uma URL M3U ou um arquivo.</string>
+    <string name="add_url">Adicionar URL</string>
+    <string name="add_file">Adicionar arquivo</string>
+    <string name="search_hint">Buscar…</string>
+    <string name="disclaimer">Este app não fornece conteúdo. Use apenas listas às quais você tem direito de acesso.</string>
+</resources>

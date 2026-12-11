@@ -1,0 +1,9 @@
+package com.example.iptvplayer.data
+
+import androidx.room.Database
+import androidx.room.RoomDatabase
+
+@Database(entities = [Playlist::class, Entry::class], version = 1, exportSchema = false)
+abstract class AppDb : RoomDatabase() {
+    abstract fun dao(): AppDao
+}
